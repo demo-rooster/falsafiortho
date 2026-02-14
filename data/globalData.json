@@ -1,157 +1,172 @@
 {
-    "enable_development_mode": false,
-    "company_name": "Sekijima Orthodontics",
-    "domain": "sekijimaorthodontics.com",
-    "email": "drbob@sekijimaorthodontics.com",
-    "phone": {
-      "number": "(425) 235-4830",
-      "href": "tel:+14252354830",
-      "aria": "4 2 5, 2 3 5, 4 8 3 0"
+  "enable_development_mode": false,
+  "company_name": "Rebecca Falsafi, DDS, MS, PC",
+  "domain": "www.falsafiortho.com",
+  "email": "info@falsafiortho.com",
+  "phone": {
+    "number": "(716) 631-2166",
+    "href": "tel:+17166312166",
+    "aria": "7 1 6, 6 3 1, 2 1 6 6"
+  },
+  "location": [
+    {
+      "title": "East Amherst (Primary Office)",
+      "address": {
+        "street": "6161 Transit Road",
+        "suite": "Suite 10",
+        "city_state": "East Amherst, NY 14051",
+        "coordinates": {
+          "longitude": "-78.696183",
+          "latitude": "43.015571"
+        }
+      },
+      "phone": {
+        "number": "(716) 631-2166",
+        "href": "tel:+17166312166"
+      },
+      "email": "info@falsafiortho.com",
+      "hours": [
+        {
+          "day": "Monday",
+          "time": "9:00am \u000211:00pm"
+        },
+        {
+          "day": "Tuesday",
+          "time": "8:00am \u000205:00pm"
+        },
+        {
+          "day": "Wednesday",
+          "time": "8:00am \u000205:00pm"
+        },
+        {
+          "day": "Thursday",
+          "time": "8:00am \u000205:00pm"
+        },
+        {
+          "day": "Friday",
+          "time": "Closed"
+        },
+        {
+          "day": "Saturday",
+          "time": "9:00am \u00021:00pm (once a month)"
+        }
+      ],
+      "directions_link": {
+        "href": "https://www.google.com/maps/search/?api=1&query=6161+Transit+Road+Suite+10+East+Amherst+NY+14051",
+        "label": "Get Directions"
+      },
+      "special_note": "Saturday appointments available once a month. For emergencies after hours call the on-call assistant at (716) 908-7064."
+    }
+  ],
+  "typography": [
+    {
+      "label": "font",
+      "font": "'Open Sans', helvetica, arial, sans-serif"
     },
-    "location": [
+    {
+      "label": "font-title",
+      "font": "'Archivo', sans-serif"
+    }
+  ],
+  "top_bar": {
+    "enable_top_bar": false,
+    "type": "links",
+    "theme": "dark",
+    "content_alignment": "right",
+    "links": [
       {
-        "title": "Renton Office",
-        "address": {
-          "street": "1620 Duvall Ave NE",
-          "suite": "Suite B",
-          "city_state": "Renton, WA 98059",
-          "coordinates": {
-            "longitude": "-122.155779",
-            "latitude": "47.506681"
-          }
-        },
-        "phone": {
-          "number": "(425) 235-4830",
-          "href": "tel:+14252354830"
-        },
-        "email": "drbob@sekijimaorthodontics.com",
-        "hours": [
-          {
-            "day": "Monday",
-            "time": "9:00am - 5:00pm"
-          },
-          {
-            "day": "Tuesday",
-            "time": "9:00am - 5:00pm"
-          },
-          {
-            "day": "Wednesday",
-            "time": "9:00am - 1:00pm"
-          },
-          {
-            "day": "Thursday",
-            "time": "12:00pm - 5:30pm"
-          },
-          {
-            "day": "Friday",
-            "time": "Closed"
-          },
-          {
-            "day": "Saturday",
-            "time": "Closed"
-          },
-          {
-            "day": "Sunday",
-            "time": "Closed"
-          }
-        ],
-        "directions_link": {
-          "href": "http://maps.google.com/maps?client=safari&q=1620+Duvall+Ave+NE+Suite+B+Renton,+WA+98059&oe=UTF-8&ie=UTF8&hq=&hnear=1620+Duvall+Ave+NE,+Renton,+Washington+98059&gl=us&vpsrc=0&ll=47.506681,-122.155779&spn=0.00761,0.01929&z=14&iwloc=A&source=embed",
-          "label": "Get Directions"
-        },
-        "special_note": ""
-      }
-    ],
-    "typography": [
-      {
-        "label": "font",
-        "font": "'Open Sans', helvetica, arial, sans-serif"
+        "icon": "linkedin",
+        "text": "6161 Transit Road, Suite 10, East Amherst, NY 14051",
+        "href": "https://www.google.com/maps/search/?api=1&query=6161+Transit+Road+Suite+10+East+Amherst+NY+14051",
+        "label": "View 6161 Transit Road, Suite 10, East Amherst, NY 14051 on google maps",
+        "new_window": true
       },
       {
-        "label": "font-title",
-        "font": "'Archivo', sans-serif"
+        "icon": "phone",
+        "text": "(716) 631-2166",
+        "href": "tel:+17166312166",
+        "label": "Call (716) 631-2166",
+        "new_window": false
       }
     ],
-    "top_bar": {
-      "enable_top_bar": true,
-      "type": "links",
-      "theme": "light",
-      "content_alignment": "right",
-      "links": [
-        {
-          "icon": "google",
-          "text": "1620 Duvall Ave NE Suite B, Renton, WA 98059",
-          "href": "http://maps.google.com/maps?client=safari&q=1620+Duvall+Ave+NE+Suite+B+Renton,+WA+98059&oe=UTF-8&ie=UTF8&hq=&hnear=1620+Duvall+Ave+NE,+Renton,+Washington+98059&gl=us&vpsrc=0&ll=47.506681,-122.155779&spn=0.00761,0.01929&z=14&iwloc=A&source=embed",
-          "label": "View 1620 Duvall Ave NE Suite B, Renton, WA 98059 on Google Maps",
-          "new_window": true
-        },
-        {
-          "icon": "phone",
-          "text": "(425) 235-4830",
-          "href": "tel:+14252354830",
-          "label": "Call Sekijima Orthodontics",
-          "new_window": false
-        }
-      ],
-      "announcement": {
-        "icon": "tooth-stars",
-        "label": "Complimentary consultation",
-        "text": "We offer a complimentary initial consultation that includes an exam, pano x-ray, and discussion of treatment options.",
-        "mobile_text": "Free consultation",
-        "modal": {
-          "title": "Complimentary Initial Consultation",
-          "text": "<p>There is no charge for your first consultation. We include a thorough exam, diagnostic imaging when needed, and a clear discussion of recommended options and timing. If treatment is appropriate, diagnostic records can often be taken the same day to streamline your care.</p><p>To prepare, please download and complete the New Patient and Medical History forms from our website and bring them to your appointment.</p>"
+    "announcement": {
+      "icon": "phone",
+      "label": "Virtual Consult & New Patient Info",
+      "text": "Schedule a consultation, start a virtual SmileSnap consult, or complete new patient forms before your visit.",
+      "mobile_text": "Virtual Consult & New Patients",
+      "modal": {
+        "title": "Start Your Visit",
+        "text": "<p>We welcome new patients of all ages. Begin with a quick virtual consult via SmileSnap, download patient forms, or call our East Amherst office to schedule a visit.</p><p>If you need urgent care after hours call our on-call assistant at (716) 908-7064. For appointment requests use the Schedule Consultation button in the header.</p>"
+      }
+    }
+  },
+  "nav": {
+    "cta_buttons": true,
+    "buttons": [
+      {
+        "button": {
+          "type": "nuxt",
+          "style": "primary",
+          "label": "Schedule Consultation",
+          "aria_label": "Schedule a consultation",
+          "href": "",
+          "path": "/contact",
+          "hash": "#form",
+          "external": false,
+          "include_icon": false,
+          "icon": "tooth-two-v2",
+          "color": "primary"
         }
       }
-    },
-    "nav": {
-      "cta_buttons": true,
-      "buttons": [
-        {
-          "button": {
-            "type": "nuxt",
-            "style": "primary",
-            "label": "Schedule Consultation",
-            "aria_label": "Schedule a consultation",
-            "href": "",
-            "path": "/appointments",
-            "hash": "",
-            "external": false,
-            "include_icon": false,
-            "icon": "phone",
-            "color": "primary"
-          }
-        }
-      ],
-      "floating": true
-    },
-    "footer": {
-      "social_media": [
-        {
-          "href": "https://www.facebook.com/Sekijimaorthodontics1",
-          "icon": "facebook"
-        }
-      ],
-      "add_border": false
-    },
-    "enable_popup": false,
-    "popup": {
-      "title": "Welcome to Sekijima Orthodontics",
-      "text": "",
-      "image": {
-        "src": "",
-        "webp": "",
-        "alt": "",
-        "aria_hidden": false,
-        "bgColor": "",
-        "imageBackground": false,
-        "addLoader": false,
-        "objectPosition": "",
-        "forceAlt": "",
-        "loading_mask": "",
-        "image_selection_hints": {
-          "context_category": "Contact Hero"
-        }
+    ],
+    "floating": false
+  },
+  "primary_cta": {
+    "label": "Schedule Consultation",
+    "path": "/contact",
+    "hash": "#form",
+    "external": false,
+    "href": ""
+  },
+  "footer": {
+    "social_media": [
+      {
+        "href": "https://www.facebook.com/RebeccaFalsafiDDS",
+        "icon": "facebook"
+      },
+      {
+        "href": "https://www.instagram.com/falsafiortho/",
+        "icon": "instagram"
+      },
+      {
+        "href": "https://www.youtube.com/user/DrFalsafi?feature=guide",
+        "icon": "youtube"
+      },
+      {
+        "href": "https://www.yelp.com/biz/rebecca-falsafi-dds-ms-pc-east-amherst-2",
+        "icon": "yelp"
+      }
+    ],
+    "add_border": false
+  },
+  "enable_popup": false,
+  "popup": {
+    "title": "Welcome to Rebecca Falsafi Orthodontics",
+    "text": "We provide comfortable, modern orthodontic care for children, teens and adults. Schedule a consultation or start a virtual SmileSnap consult.",
+    "image": {
+      "src": "https://www.falsafiortho.com/wp-content/uploads/2017/12/logo.png",
+      "webp": "",
+      "alt": "Rebecca Falsafi Orthodontics logo",
+      "aria_hidden": false,
+      "bgColor": "",
+      "imageBackground": false,
+      "addLoader": false,
+      "objectPosition": "",
+      "forceAlt": "",
+      "loading_mask": "",
+      "image_selection_hints": {
+        "context_category": "About Hero"
       }
     }
   }
+}
